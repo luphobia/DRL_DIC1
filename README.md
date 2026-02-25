@@ -2,6 +2,9 @@
 
 參考 [0225DRL_DIC1](https://huanchen1107.github.io/0225DRL_DIC1/) 所製作的個人展示網頁。
 
+## Live Demo
+https://luphobia.github.io/DRL_DIC1/
+
 ## 內容說明
 
 - **姓名顯示**：頁面中央以大型漸層字體顯示「陳家蓁」
